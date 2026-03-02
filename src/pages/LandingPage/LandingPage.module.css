@@ -1,0 +1,178 @@
+.page {
+    animation: fadeIn var(--transition-slow);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -100px;
+    padding-top: 100px;
+}
+
+.heroBg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.heroImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.heroOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(17, 17, 17, 0.1) 0%,
+            rgba(17, 17, 17, 0.5) 100%);
+}
+
+.heroContent {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 800px;
+    padding-top: 100px;
+}
+
+.heroTitle {
+    font-size: 3.5rem;
+    color: var(--color-text);
+    margin-bottom: var(--space-24);
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    animation: textFadeUp 1s ease 0.3s forwards;
+}
+
+.heroTagline {
+    font-size: 1.125rem;
+    color: rgba(253, 250, 246, 0.9);
+    margin-bottom: var(--space-48);
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    animation: textFadeUp 1s ease 0.6s forwards;
+}
+
+.heroContent> :last-child {
+    opacity: 0;
+    animation: textFadeUp 1s ease 0.9s forwards;
+}
+
+@keyframes textFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (min-width: 768px) {
+    .heroTitle {
+        font-size: 5rem;
+    }
+
+    .heroTagline {
+        font-size: 1.25rem;
+    }
+}
+
+.intro {
+    padding: var(--space-120) 0;
+    background-color: var(--color-bg);
+    text-align: center;
+}
+
+.introContainer {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.introText {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    font-weight: 300;
+    line-height: 1.5;
+    color: var(--color-text);
+    font-style: italic;
+}
+
+@media (min-width: 768px) {
+    .introText {
+        font-size: 2.25rem;
+    }
+
+    .intro {
+        padding: calc(var(--space-120) * 1.5) 0;
+    }
+}
+
+.featured {
+    padding: var(--space-120) 0;
+    background-color: var(--color-bg);
+}
+
+.featuredHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: var(--space-48);
+}
+
+.featuredTitle {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.featuredGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-32);
+}
+
+@media (min-width: 768px) {
+    .featuredGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .featuredGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Make middle item slightly offset vertically for an asymmetric look */
+    .featuredGrid>*:nth-child(2) {
+        margin-top: calc(var(--space-72) * 1.5);
+    }
+}

@@ -1,0 +1,226 @@
+.page {
+    padding-top: calc(var(--space-72) * 2);
+    padding-bottom: var(--space-72);
+    min-height: 100vh;
+    animation: fadeIn var(--transition-slow);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-48);
+}
+
+@media (min-width: 1024px) {
+    .layout {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-72);
+        align-items: start;
+    }
+}
+
+.imageColumn {
+    width: 100%;
+    position: relative;
+    background-color: var(--color-surface);
+}
+
+.mainImage {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+}
+
+@media (min-width: 1024px) {
+    .imageColumn {
+        position: sticky;
+        top: 120px;
+    }
+}
+
+.infoColumn {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    margin-bottom: var(--space-32);
+    padding-bottom: var(--space-24);
+    border-bottom: 1px solid rgba(244, 240, 234, 0.1);
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: var(--space-16);
+    line-height: 1.1;
+}
+
+.price {
+    font-size: 1.25rem;
+    color: var(--color-accent);
+    font-family: var(--font-body);
+}
+
+.heroDescription {
+    margin-bottom: var(--space-48);
+}
+
+.heroDescription p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--color-text);
+    font-weight: 300;
+}
+
+.divider {
+    height: 1px;
+    background-color: rgba(253, 250, 246, 0.1);
+    width: 100%;
+    margin: var(--space-48) 0;
+}
+
+.moodBlock {
+    margin-bottom: var(--space-48);
+}
+
+.moodText {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    color: var(--color-text);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.sectionTitle {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(253, 250, 246, 0.5);
+    margin-bottom: var(--space-24);
+}
+
+.ritualNotes {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-32);
+}
+
+.noteLayer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+.noteTitle {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--color-accent);
+}
+
+.noteText {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(253, 250, 246, 0.8);
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-24);
+    margin-bottom: var(--space-48);
+    padding: var(--space-24) 0;
+    border-top: 1px solid rgba(244, 240, 234, 0.1);
+    border-bottom: 1px solid rgba(244, 240, 234, 0.1);
+}
+
+.detailItem {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+}
+
+.detailLabel {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(244, 240, 234, 0.5);
+}
+
+.detailValue {
+    font-size: 0.875rem;
+}
+
+.sizes {
+    margin-bottom: var(--space-48);
+}
+
+.sizeOptions {
+    display: flex;
+    gap: var(--space-16);
+}
+
+.sizeBtn {
+    background: transparent;
+    border: 1px solid rgba(244, 240, 234, 0.3);
+    color: var(--color-text);
+    padding: var(--space-16) var(--space-24);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all var(--transition-ease);
+}
+
+.sizeBtn:hover {
+    border-color: var(--color-text);
+}
+
+.selectedSize {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.addToCart {
+    margin-bottom: var(--space-24);
+}
+
+.shippingNotice {
+    font-size: 0.75rem;
+    text-align: center;
+    color: rgba(244, 240, 234, 0.5);
+}
+
+/* Error Page */
+.errorPage {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    animation: fadeIn var(--transition-slow);
+}
+
+.errorTitle {
+    font-size: 4rem;
+    margin-bottom: var(--space-16);
+    color: var(--color-accent);
+}
+
+.errorMessage {
+    font-size: 1.25rem;
+    color: rgba(244, 240, 234, 0.7);
+    margin-bottom: var(--space-48);
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "aurora-01",
+    "name": "Élan Aurora",
+    "shortDescription": "A refined balance of soft woods and warm vanilla.",
+    "price": 285,
+    "image": "/assets/Elan Aurora.png",
+    "description": "Crafted carefully in Grasse, Élan Aurora unfolds on the skin with quiet elegance. It is an intimate, memorable fragrance that evokes the timeless romance of early twilight.",
+    "mood": "Warm. Intimate. An evening of quiet connection.",
+    "notesRitual": {
+      "top": "A crisp note of black pepper softened by warm saffron.",
+      "heart": "Damascus rose resting gently on subtle cypriol wood.",
+      "base": "Smooth ambergris and amber vanilla lingering on the skin."
+    },
+    "longevity": "12+ hours unfolding",
+    "occasion": "Best worn after dusk.",
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "id": "aurora-02",
+    "name": "Lumière Aurora",
+    "shortDescription": "Crisp white florals softly illuminated by morning light.",
+    "price": 260,
+    "image": "/assets/Lumeira Aurora.png",
+    "description": "Lumière Aurora captures the serene beauty of a quiet morning. Minimalist and refined, it leaves a trail of soft, elegant romance that lingers like a gentle memory.",
+    "mood": "Quiet. Serene. Gentle morning light through sheer curtains.",
+    "notesRitual": {
+      "top": "A spark of aldehydes settling into delicate white tea.",
+      "heart": "Soft jasmine absolute and fresh morning lily.",
+      "base": "Clean white musk melting seamlessly into smooth cedarwood."
+    },
+    "longevity": "8-10 hours resting closely",
+    "occasion": "Signature scent for an unforgettable first encounter.",
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "id": "aurora-03",
+    "name": "Sève Aurora",
+    "shortDescription": "Golden resins and warm spices offering quiet luxury.",
+    "price": 310,
+    "image": "/assets/Seve Aurora.png",
+    "description": "Subtly opulent and timeless. Sève Aurora wraps the wearer in a refined halo of precious resins, offering a sophisticated interpretation of ancient Parisian romance.",
+    "mood": "Opulent. Warm. A softly lit room and meaningful glances.",
+    "notesRitual": {
+      "top": "Cardamom pods layered with sweet, bitter orange peel.",
+      "heart": "Warm myrrh intertwined with rich labdanum.",
+      "base": "Smooth benzoin and tonka bean."
+    },
+    "longevity": "14+ hours commanding the room",
+    "occasion": "Reserved for winter evenings and unbridled passion.",
+    "sizes": [
+      "50ml",
+      "100ml",
+      "250ml"
+    ]
+  },
+  {
+    "id": "aurora-04",
+    "name": "Velours Rouge Aurora",
+    "shortDescription": "A romantic bouquet of velvet rose and deep plum.",
+    "price": 290,
+    "image": "/assets/Velours Rouge Aurora.png",
+    "description": "Deeply romantic and sophisticated. Velours Rouge Aurora offers an elegant embrace of deep red petals and dark fruit, drying down to an intimate, skin-soft leather that speaks of lasting allure.",
+    "mood": "Sophisticated. Sensual. A long gaze across a dimly lit room.",
+    "notesRitual": {
+      "top": "Ripe black plum brightened with a touch of pink peppercorn.",
+      "heart": "Classic Turkish rose intertwined with smooth tuberose.",
+      "base": "Soft worn leather and warm skin-like undertones."
+    },
+    "longevity": "10-12 hours trailing fiercely behind you",
+    "occasion": "Dim-lit dinners leading into long, dark nights.",
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  },
+  {
+    "id": "aurora-05",
+    "name": "Fumée Aurora",
+    "shortDescription": "A grounding, earthy blend of fresh leaves and subtle smoke.",
+    "price": 275,
+    "image": "/assets/Fumee Aurora.png",
+    "description": "Fumée Aurora captures the quiet romance of nature. It evokes the tranquil atmosphere of a forest floor after rain, accompanied by the comforting memory of a distant fire.",
+    "mood": "Earthy. Calming. A quiet walk through an ancient wood.",
+    "notesRitual": {
+      "top": "Fresh pine needles and subtle juniper.",
+      "heart": "Damp oakmoss breathing through green fig leaves.",
+      "base": "Subtle birch smoke curling up through aged cedar."
+    },
+    "longevity": "10+ hours rooted deeply into the skin",
+    "occasion": "Escape, solitude, and rain-soaked afternoons.",
+    "sizes": [
+      "50ml",
+      "100ml"
+    ]
+  }
+]

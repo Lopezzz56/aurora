@@ -1,0 +1,122 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-16);
+    text-decoration: none;
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background-color: var(--color-surface);
+}
+
+.imageWrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(17, 17, 17, 0.25);
+    pointer-events: none;
+    transition: background-color var(--transition-slow);
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow), opacity var(--transition-slow);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(13, 13, 12, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity var(--transition-slow);
+}
+
+.viewDetails {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-text);
+    border: 1px solid var(--color-text);
+    padding: var(--space-8) var(--space-16);
+    background: rgba(13, 13, 12, 0.5);
+    backdrop-filter: blur(4px);
+    transform: translateY(10px);
+    transition: transform var(--transition-slow);
+}
+
+.card:hover .image {
+    transform: scale(1.03);
+}
+
+.card:hover .overlay {
+    opacity: 1;
+}
+
+.card:hover .viewDetails {
+    transform: translateY(0);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+    padding-top: var(--space-8);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.name {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    margin: 0;
+    color: var(--color-text);
+    font-weight: 300;
+}
+
+.price {
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-accent);
+}
+
+.description {
+    font-size: 0.875rem;
+    color: rgba(253, 250, 246, 0.7);
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-height: 1.6;
+}
+
+/* Featured variation styles */
+.featured .imageWrapper {
+    aspect-ratio: 3 / 4;
+}
+
+.featured .name {
+    font-size: 2rem;
+}
